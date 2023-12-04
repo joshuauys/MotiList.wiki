@@ -2,6 +2,11 @@ Welcome to the MotiList wiki!
 
 **Resources**
 
-Figma: https://www.figma.com/file/WtOHyCZ96QCOV1Mu1AWOkX/MotiList?type=design&node-id=0-1&mode=design&t=9spArsuuJlOYvKbn-0
+# Final Report
+[Final Report.pdf](https://github.com/joshuauys/MotiList/files/13550056/Final.Report.pdf)
 
-G Drive: https://drive.google.com/drive/u/0/folders/1DJxHOg5TYsE3U1wAlyf390DtRTi_GPYb
+# Poster
+![Poster](https://github.com/joshuauys/MotiList/assets/97102576/fc7b0898-a331-4a44-af82-020eaa04731c)
+
+# STP
+[STP.pdf](https://github.com/joshuauys/MotiList/files/13550065/STP.pdf)
